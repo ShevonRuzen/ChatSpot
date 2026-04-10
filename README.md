@@ -4,9 +4,9 @@ ChatSpot is a full-stack chat application with a React Native frontend and a Jav
 
 ## Project Overview
 
-- `Frontend/ChatApp/ChatApp`: React Native app built with Expo, TypeScript, and Tailwind-style styling.
-- `Backend/gdrive.txt`: Java web application using Servlets, Hibernate ORM, WebSocket support, and GlassFish deployment.
-- The application supports real-time chat, user authentication, profile images, and message persistence.
+- `Frontend/`: React Native app built with Expo, TypeScript, and NativeWind styling.
+- `Backend/`: placeholder folder currently containing `gdrive.txt`.
+- The application is intended to support real-time chat, user authentication, profile images, and message persistence.
 
 ## Key Features
 
@@ -43,31 +43,24 @@ ChatSpot is a full-stack chat application with a React Native frontend and a Jav
 ```
 ChatSpot_Frontend&Backend/
 ├── Backend/
-│   └── ChatApp/
-│       └── ChatApp/
-│           ├── build.xml
-│           ├── nbproject/
-│           ├── src/
-│           │   ├── java/
-│           │   │   ├── controller/
-│           │   │   ├── dto/
-│           │   │   ├── entity/
-│           │   │   ├── socket/
-│           │   │   └── util/
-│           │   └── conf/
-│           └── web/
-│               └── index.html
+│   └── gdrive.txt
 └── Frontend/
-    └── ChatApp/
-        └── ChatApp/
-            ├── App.tsx
-            ├── index.ts
-            ├── package.json
-            ├── tsconfig.json
-            ├── babel.config.js
-            ├── tailwind.config.js
-            ├── global.css
-            └── assets/
+    ├── .expo/
+    ├── .gitignore
+    ├── .vscode/
+    ├── app.json
+    ├── App.tsx
+    ├── assets/
+    ├── babel.config.js
+    ├── global.css
+    ├── index.ts
+    ├── metro.config.js
+    ├── nativewind-env.d.ts
+    ├── node_modules/
+    ├── package-lock.json
+    ├── package.json
+    ├── tailwind.config.js
+    └── tsconfig.json
 ```
 
 ## Running the Frontend
@@ -79,10 +72,9 @@ ChatSpot_Frontend&Backend/
 
 ## Running the Backend
 
-1. Open `Backend/ChatApp/ChatApp` in NetBeans or IntelliJ IDEA.
-2. Ensure the MySQL database is configured and accessible.
-3. Build and deploy the Java web app to GlassFish.
-4. Start the backend server and verify the WebSocket/API endpoints.
+- The current repository includes only the frontend React Native app in `Frontend/`.
+- The `Backend/` folder currently contains a placeholder file and does not include the Java backend sources.
+- If you add the backend sources later, open them in NetBeans or IntelliJ IDEA and deploy to GlassFish.
 
 ## Notes
 
