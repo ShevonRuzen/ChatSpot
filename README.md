@@ -5,7 +5,7 @@ ChatSpot is a full-stack chat application with a React Native frontend and a Jav
 ## Project Overview
 
 - `Frontend/ChatApp/ChatApp`: React Native app built with Expo, TypeScript, and Tailwind-style styling.
-- `Backend/ChatApp/ChatApp`: Java web application using Servlets, Hibernate ORM, WebSocket support, and GlassFish deployment.
+- `Backend/gdrive.txt`: Java web application using Servlets, Hibernate ORM, WebSocket support, and GlassFish deployment.
 - The application supports real-time chat, user authentication, profile images, and message persistence.
 
 ## Key Features
